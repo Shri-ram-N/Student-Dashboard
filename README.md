@@ -2,7 +2,7 @@
 
 A responsive web application to manage student records, track academic performance, and analyze student marks through a simple dashboard.
 
-**Live Demo:** [View Student Performance Dashboard](https://shri-ram-n.github.io/student-dashboard/)
+**Live Demo:** [View Student Performance Dashboard](https://shri-ram-n.github.io/Student-Dashboard/)
 
 **Source Code:** [GitHub Repository](https://github.com/Shri-ram-N/student-dashboard)
 
